@@ -12,12 +12,12 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.35.0",
+    "@strapi/plugin-cloud": "5.50.0",
     "@strapi/plugin-seo": "^2.0.8",
-    "@strapi/plugin-users-permissions": "5.35.0",
-    "@strapi/provider-email-nodemailer": "5.35.0",
-    "@strapi/strapi": "5.35.0",
-    "@strapi/types": "5.35.0",
+    "@strapi/plugin-users-permissions": "5.50.0",
+    "@strapi/provider-email-nodemailer": "5.50.0",
+    "@strapi/strapi": "5.50.0",
+    "@strapi/types": "5.50.0",
     "better-sqlite3": "11.3.0",
     "dotenv": "^16.4.7",
     "gaxios": "^6.7.1",

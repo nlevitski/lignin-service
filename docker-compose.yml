@@ -3,6 +3,7 @@ services:
     build:
       context: .
       target: production
+    container_name: lignin-prod
     env_file: .env
     environment:
       NODE_ENV: production
