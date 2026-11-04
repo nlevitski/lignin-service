@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "site_contacts",
+  "info": {
+    "singularName": "site-contact",
+    "pluralName": "site-contacts",
+    "displayName": "Контакты сайтов",
+    "description": "Контакты для меню и подвала. После сохранения сайт обновляется через ISR (интервал кеша 60 секунд)."
+  },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "site": {
+      "type": "enumeration",
+      "enum": ["lignin.by", "ligninsorbent.ru"],
+      "required": true,
+      "unique": true,
+      "column": { "unique": true, "notNullable": true }
+    },
+    "legalName": { "type": "string", "required": true },
+    "country": { "type": "string", "required": true },
+    "showCountry": { "type": "boolean", "required": true, "default": false },
+    "phone": { "type": "string", "required": true, "regex": "^\\+[1-9][0-9]{6,14}$" },
+    "phoneFormatted": { "type": "string", "required": true },
+    "email": { "type": "email", "required": true },
+    "whatsappUrl": { "type": "string", "regex": "^https://[^\\s]+$" },
+    "telegramUrl": { "type": "string", "regex": "^https://[^\\s]+$" },
+    "instagramUrl": { "type": "string", "regex": "^https://[^\\s]+$" }
+  }
+}

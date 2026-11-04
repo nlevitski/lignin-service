@@ -777,6 +777,48 @@ export interface ApiMetaTagMetaTag extends Struct.CollectionTypeSchema {
 	};
 }
 
+export interface ApiSiteContactSiteContact extends Struct.CollectionTypeSchema {
+	collectionName: "site_contacts";
+	info: {
+		description: "\u041A\u043E\u043D\u0442\u0430\u043A\u0442\u044B \u0434\u043B\u044F \u043C\u0435\u043D\u044E \u0438 \u043F\u043E\u0434\u0432\u0430\u043B\u0430. \u041F\u043E\u0441\u043B\u0435 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u044F \u0441\u0430\u0439\u0442 \u043E\u0431\u043D\u043E\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u0447\u0435\u0440\u0435\u0437 ISR (\u0438\u043D\u0442\u0435\u0440\u0432\u0430\u043B \u043A\u0435\u0448\u0430 60 \u0441\u0435\u043A\u0443\u043D\u0434).";
+		displayName: "\u041A\u043E\u043D\u0442\u0430\u043A\u0442\u044B \u0441\u0430\u0439\u0442\u043E\u0432";
+		pluralName: "site-contacts";
+		singularName: "site-contact";
+	};
+	options: {
+		draftAndPublish: false;
+	};
+	attributes: {
+		country: Schema.Attribute.String & Schema.Attribute.Required;
+		createdAt: Schema.Attribute.DateTime;
+		createdBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
+			Schema.Attribute.Private;
+		email: Schema.Attribute.Email & Schema.Attribute.Required;
+		instagramUrl: Schema.Attribute.String;
+		legalName: Schema.Attribute.String & Schema.Attribute.Required;
+		locale: Schema.Attribute.String & Schema.Attribute.Private;
+		localizations: Schema.Attribute.Relation<
+			"oneToMany",
+			"api::site-contact.site-contact"
+		> &
+			Schema.Attribute.Private;
+		phone: Schema.Attribute.String & Schema.Attribute.Required;
+		phoneFormatted: Schema.Attribute.String & Schema.Attribute.Required;
+		publishedAt: Schema.Attribute.DateTime;
+		showCountry: Schema.Attribute.Boolean &
+			Schema.Attribute.Required &
+			Schema.Attribute.DefaultTo<false>;
+		site: Schema.Attribute.Enumeration<["lignin.by", "ligninsorbent.ru"]> &
+			Schema.Attribute.Required &
+			Schema.Attribute.Unique;
+		telegramUrl: Schema.Attribute.String;
+		updatedAt: Schema.Attribute.DateTime;
+		updatedBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
+			Schema.Attribute.Private;
+		whatsappUrl: Schema.Attribute.String;
+	};
+}
+
 export interface ApiSitemapPageSitemapPage extends Struct.SingleTypeSchema {
 	collectionName: "sitemap_pages";
 	info: {
@@ -1413,6 +1455,7 @@ declare module "@strapi/strapi" {
 			"api::hero-content.hero-content": ApiHeroContentHeroContent;
 			"api::home-page.home-page": ApiHomePageHomePage;
 			"api::meta-tag.meta-tag": ApiMetaTagMetaTag;
+			"api::site-contact.site-contact": ApiSiteContactSiteContact;
 			"api::sitemap-page.sitemap-page": ApiSitemapPageSitemapPage;
 			"api::sitemap.sitemap": ApiSitemapSitemap;
 			"api::widget.widget": ApiWidgetWidget;
