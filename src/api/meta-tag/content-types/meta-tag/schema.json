@@ -9,6 +9,7 @@
   "options": {
     "draftAndPublish": true
   },
+  "pluginOptions": { "content-manager": { "visible": false } },
   "attributes": {
     "title": {
       "type": "string",

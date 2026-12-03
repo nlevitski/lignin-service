@@ -460,7 +460,7 @@ export interface ApiAboutUsAboutUs extends Struct.SingleTypeSchema {
 	collectionName: "about_uses";
 	info: {
 		description: "";
-		displayName: "About Us";
+		displayName: "\u041E \u043D\u0430\u0441";
 		pluralName: "about-uses";
 		singularName: "about-us";
 	};
@@ -489,7 +489,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
 	collectionName: "articles";
 	info: {
 		description: "";
-		displayName: "Article";
+		displayName: "\u0421\u0442\u0430\u0442\u044C\u0438";
 		pluralName: "articles";
 		singularName: "article";
 	};
@@ -544,6 +544,11 @@ export interface ApiArticlesPageArticlesPage extends Struct.SingleTypeSchema {
 	options: {
 		draftAndPublish: true;
 	};
+	pluginOptions: {
+		"content-manager": {
+			visible: false;
+		};
+	};
 	attributes: {
 		createdAt: Schema.Attribute.DateTime;
 		createdBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
@@ -567,7 +572,7 @@ export interface ApiBigboardBigboard extends Struct.CollectionTypeSchema {
 	collectionName: "bigboards";
 	info: {
 		description: "";
-		displayName: "Bigboard";
+		displayName: "\u041E\u0441\u043D\u043E\u0432\u043D\u044B\u0435 \u0431\u043B\u043E\u043A\u0438 \u0433\u043B\u0430\u0432\u043D\u043E\u0439";
 		pluralName: "bigboards";
 		singularName: "bigboard";
 	};
@@ -612,7 +617,7 @@ export interface ApiExcludedArticleExcludedArticle
 	extends Struct.CollectionTypeSchema {
 	collectionName: "excluded_articles";
 	info: {
-		displayName: "ExcludedArticle";
+		displayName: "\u0418\u0441\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F \u0438\u0437 \u0441\u043F\u0438\u0441\u043A\u0430 \u0441\u0442\u0430\u0442\u0435\u0439";
 		pluralName: "excluded-articles";
 		singularName: "excluded-article";
 	};
@@ -641,7 +646,7 @@ export interface ApiFeedbackFormFeedbackForm extends Struct.SingleTypeSchema {
 	collectionName: "feedback_forms";
 	info: {
 		description: "";
-		displayName: "Feedback Form";
+		displayName: "\u0424\u043E\u0440\u043C\u0430 \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0441\u0432\u044F\u0437\u0438";
 		pluralName: "feedback-forms";
 		singularName: "feedback-form";
 	};
@@ -683,6 +688,11 @@ export interface ApiHeroContentHeroContent extends Struct.SingleTypeSchema {
 	options: {
 		draftAndPublish: false;
 	};
+	pluginOptions: {
+		"content-manager": {
+			visible: false;
+		};
+	};
 	attributes: {
 		background: Schema.Attribute.Media<
 			"images" | "files" | "videos" | "audios",
@@ -710,7 +720,8 @@ export interface ApiHeroContentHeroContent extends Struct.SingleTypeSchema {
 export interface ApiHomePageHomePage extends Struct.CollectionTypeSchema {
 	collectionName: "home_pages";
 	info: {
-		displayName: "Home page";
+		description: "\u041F\u0435\u0440\u0432\u044B\u0439 \u044D\u043A\u0440\u0430\u043D \u0438 SEO \u0434\u043B\u044F \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u0441\u0430\u0439\u0442\u0430. \u0412 \u043D\u0430\u0447\u0430\u043B\u0435 \u0441\u043F\u0438\u0441\u043A\u0430 \u0444\u043E\u043D\u043E\u0432\u044B\u0445 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0439 \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u0444\u043E\u043D \u0434\u043B\u044F \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0430, \u0437\u0430\u0442\u0435\u043C \u0444\u043E\u043D \u0434\u043B\u044F \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u0430.";
+		displayName: "\u0413\u043B\u0430\u0432\u043D\u044B\u0435 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B";
 		pluralName: "home-pages";
 		singularName: "home-page";
 	};
@@ -754,6 +765,11 @@ export interface ApiMetaTagMetaTag extends Struct.CollectionTypeSchema {
 	options: {
 		draftAndPublish: true;
 	};
+	pluginOptions: {
+		"content-manager": {
+			visible: false;
+		};
+	};
 	attributes: {
 		createdAt: Schema.Attribute.DateTime;
 		createdBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
@@ -782,7 +798,7 @@ export interface ApiSiteArticlesPageSiteArticlesPage
 	collectionName: "site_articles_pages";
 	info: {
 		description: "\u0417\u0430\u0433\u043E\u043B\u043E\u0432\u043E\u043A \u0438 SEO \u0434\u043B\u044F \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B /articles \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u0441\u0430\u0439\u0442\u0430.";
-		displayName: "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0441\u0442\u0430\u0442\u0435\u0439 \u043F\u043E \u0441\u0430\u0439\u0442\u0430\u043C";
+		displayName: "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0441\u0442\u0430\u0442\u0435\u0439";
 		pluralName: "site-articles-pages";
 		singularName: "site-articles-page";
 	};
@@ -863,6 +879,11 @@ export interface ApiSitemapPageSitemapPage extends Struct.SingleTypeSchema {
 	options: {
 		draftAndPublish: false;
 	};
+	pluginOptions: {
+		"content-manager": {
+			visible: false;
+		};
+	};
 	attributes: {
 		createdAt: Schema.Attribute.DateTime;
 		createdBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
@@ -888,7 +909,7 @@ export interface ApiSitemapPageSitemapPage extends Struct.SingleTypeSchema {
 export interface ApiSitemapSitemap extends Struct.CollectionTypeSchema {
 	collectionName: "sitemaps";
 	info: {
-		displayName: "Sitemap";
+		displayName: "\u041A\u0430\u0440\u0442\u044B \u0441\u0430\u0439\u0442\u043E\u0432";
 		pluralName: "sitemaps";
 		singularName: "sitemap";
 	};
@@ -922,7 +943,7 @@ export interface ApiWidgetWidget extends Struct.CollectionTypeSchema {
 	collectionName: "widgets";
 	info: {
 		description: "";
-		displayName: "Widget";
+		displayName: "\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0441\u0442\u0430\u0442\u0435\u0439 \u043D\u0430 \u0433\u043B\u0430\u0432\u043D\u043E\u0439";
 		pluralName: "widgets";
 		singularName: "widget";
 	};

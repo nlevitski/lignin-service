@@ -4,7 +4,8 @@
   "info": {
     "singularName": "home-page",
     "pluralName": "home-pages",
-    "displayName": "Home page"
+    "displayName": "Главные страницы",
+    "description": "Первый экран и SEO для каждого сайта. В начале списка фоновых изображений укажите фон для компьютера, затем фон для телефона."
   },
   "options": {
     "draftAndPublish": false

@@ -4,7 +4,7 @@
   "info": {
     "singularName": "excluded-article",
     "pluralName": "excluded-articles",
-    "displayName": "ExcludedArticle"
+    "displayName": "Исключения из списка статей"
   },
   "options": {
     "draftAndPublish": true

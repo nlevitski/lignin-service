@@ -4,7 +4,7 @@
   "info": {
     "singularName": "site-articles-page",
     "pluralName": "site-articles-pages",
-    "displayName": "Страницы статей по сайтам",
+    "displayName": "Страницы статей",
     "description": "Заголовок и SEO для страницы /articles каждого сайта."
   },
   "options": { "draftAndPublish": true },

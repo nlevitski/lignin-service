@@ -10,6 +10,7 @@
   "options": {
     "draftAndPublish": false
   },
+  "pluginOptions": { "content-manager": { "visible": false } },
   "attributes": {
     "path": {
       "type": "string",

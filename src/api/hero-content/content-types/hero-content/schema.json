@@ -10,7 +10,7 @@
   "options": {
     "draftAndPublish": false
   },
-  "pluginOptions": {},
+  "pluginOptions": { "content-manager": { "visible": false } },
   "attributes": {
     "content": {
       "type": "blocks"
