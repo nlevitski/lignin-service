@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "site_articles_pages",
+  "info": {
+    "singularName": "site-articles-page",
+    "pluralName": "site-articles-pages",
+    "displayName": "Страницы статей по сайтам",
+    "description": "Заголовок и SEO для страницы /articles каждого сайта."
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "site": {
+      "type": "enumeration",
+      "enum": ["lignin.by", "ligninsorbent.ru"],
+      "required": true
+    },
+    "title": { "type": "string", "required": true },
+    "seo": { "type": "component", "component": "shared.seo", "repeatable": false }
+  }
+}

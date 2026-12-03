@@ -777,6 +777,39 @@ export interface ApiMetaTagMetaTag extends Struct.CollectionTypeSchema {
 	};
 }
 
+export interface ApiSiteArticlesPageSiteArticlesPage
+	extends Struct.CollectionTypeSchema {
+	collectionName: "site_articles_pages";
+	info: {
+		description: "\u0417\u0430\u0433\u043E\u043B\u043E\u0432\u043E\u043A \u0438 SEO \u0434\u043B\u044F \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u044B /articles \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u0441\u0430\u0439\u0442\u0430.";
+		displayName: "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u0441\u0442\u0430\u0442\u0435\u0439 \u043F\u043E \u0441\u0430\u0439\u0442\u0430\u043C";
+		pluralName: "site-articles-pages";
+		singularName: "site-articles-page";
+	};
+	options: {
+		draftAndPublish: true;
+	};
+	attributes: {
+		createdAt: Schema.Attribute.DateTime;
+		createdBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
+			Schema.Attribute.Private;
+		locale: Schema.Attribute.String & Schema.Attribute.Private;
+		localizations: Schema.Attribute.Relation<
+			"oneToMany",
+			"api::site-articles-page.site-articles-page"
+		> &
+			Schema.Attribute.Private;
+		publishedAt: Schema.Attribute.DateTime;
+		seo: Schema.Attribute.Component<"shared.seo", false>;
+		site: Schema.Attribute.Enumeration<["lignin.by", "ligninsorbent.ru"]> &
+			Schema.Attribute.Required;
+		title: Schema.Attribute.String & Schema.Attribute.Required;
+		updatedAt: Schema.Attribute.DateTime;
+		updatedBy: Schema.Attribute.Relation<"oneToOne", "admin::user"> &
+			Schema.Attribute.Private;
+	};
+}
+
 export interface ApiSiteContactSiteContact extends Struct.CollectionTypeSchema {
 	collectionName: "site_contacts";
 	info: {
@@ -1455,6 +1488,7 @@ declare module "@strapi/strapi" {
 			"api::hero-content.hero-content": ApiHeroContentHeroContent;
 			"api::home-page.home-page": ApiHomePageHomePage;
 			"api::meta-tag.meta-tag": ApiMetaTagMetaTag;
+			"api::site-articles-page.site-articles-page": ApiSiteArticlesPageSiteArticlesPage;
 			"api::site-contact.site-contact": ApiSiteContactSiteContact;
 			"api::sitemap-page.sitemap-page": ApiSitemapPageSitemapPage;
 			"api::sitemap.sitemap": ApiSitemapSitemap;

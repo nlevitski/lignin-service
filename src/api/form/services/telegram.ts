@@ -10,7 +10,6 @@ interface FormData {
 const TOKEN = process.env.TELEGRAM_TOKEN;
 const CHAT_ID = +process.env.TELEGRAM_GROUP_CHAT_ID;
 let bot: TelegramBot | null = null;
-console.log('TOKEN AND CHAT ID:', TOKEN, CHAT_ID);
 if (TOKEN && CHAT_ID) {
 	bot = new TelegramBot(TOKEN, { polling: false });
 } else {

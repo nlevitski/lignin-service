@@ -1,4 +1,5 @@
 import type { Core } from '@strapi/strapi';
+import { initializeSiteArticlesPages } from './bootstrap/site-articles-pages';
 import { initializeSiteContacts } from './bootstrap/site-contacts';
 // import whatsappService from './api/form/services/whatsapp';
 export default {
@@ -19,6 +20,7 @@ export default {
 	 */
 	async bootstrap({ strapi }: { strapi: Core.Strapi }) {
 		await initializeSiteContacts(strapi);
+		await initializeSiteArticlesPages(strapi);
 		// try {
 		// 	await whatsappService.initialize();
 		// 	strapi.log.info('WhatsApp клиент успешно инициализирован');
