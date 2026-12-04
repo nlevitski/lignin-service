@@ -737,6 +737,7 @@ export interface ApiHomePageHomePage extends Struct.CollectionTypeSchema {
 			true
 		>;
 		heroContent: Schema.Attribute.Blocks;
+		heroVideo: Schema.Attribute.Media<"videos">;
 		locale: Schema.Attribute.String & Schema.Attribute.Private;
 		localizations: Schema.Attribute.Relation<
 			"oneToMany",
